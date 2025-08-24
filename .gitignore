@@ -1,0 +1,103 @@
+# --- Python ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a CI process, and should be excluded.
+*.manifest
+*.spec
+
+
+# --- Virtual Environments ---
+# It's crucial to not commit your virtual environment
+.env
+venv/
+.venv/
+env/
+ENV/
+
+
+# --- Secrets & Configuration ---
+# Environment variables file - DO NOT COMMIT THIS. It contains secrets.
+.env.*
+!/.env.example
+
+# Configuration files that might contain secrets
+config.ini
+secrets.yml
+
+
+# --- IDEs & Editors ---
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Eclipse
+.project
+.pydevproject
+.settings/
+
+
+# --- Testing & Coverage ---
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+
+# --- Databases ---
+# Local database files
+*.sqlite3
+*.db
+db.sqlite3
+
+
+# --- Logs & Temporary Files ---
+*.log
+*.log.*
+
+
+# --- OS-specific ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

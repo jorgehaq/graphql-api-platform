@@ -1,0 +1,43 @@
+services:
+  # Development
+  app-dev:
+    build:
+      context: .
+      target: development
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=development
+    env_file:
+      - .env.dev
+    volumes:
+      - .:/app
+      - /app/.venv  # exclude venv
+    depends_on:
+      - db
+
+  # Production  
+  app-prod:
+    build:
+      context: .
+      target: production
+    ports:
+      - "8000:8000" 
+    environment:
+      - ENVIRONMENT=production
+    env_file:
+      - .env.prod
+
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: grasp_db
+      POSTGRES_USER: grasp_user
+      POSTGRES_PASSWORD: grasp_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:

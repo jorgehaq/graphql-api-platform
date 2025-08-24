@@ -1,0 +1,31 @@
+[project]
+name = "graphql-api-platform"
+version = "0.1.0"
+description = "GraphQL-First API Platform with FastAPI + Strawberry"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi>=0.104.1",
+    "strawberry-graphql[fastapi]>=0.216.1", 
+    "uvicorn[standard]>=0.24.0",
+    "sqlalchemy[asyncio]>=2.0.23",
+    "asyncpg>=0.29.0",
+    "python-dotenv>=1.0.0",
+    "pydantic-settings>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black>=23.12.1",
+    "isort>=5.13.2", 
+    "flake8>=6.1.0",
+    "mypy>=1.8.0",
+    "pytest>=7.4.3",
+    "pytest-asyncio>=0.21.1",
+    "httpx>=0.25.2",
+]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
